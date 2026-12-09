@@ -247,6 +247,13 @@
 .aging-plot {min-width:0; padding:16px}
 .aging-plot h3,.aging-table-heading h3 {margin:0 0 4px}
 .aging-plot .sub {margin:0 0 8px}
+.aging-comparison {margin:0 0 18px}
+.aging-comparison-controls {grid-template-columns:repeat(2,minmax(0,1fr)); max-width:650px; margin-top:12px}
+.aging-comparison-result {margin:0; font-size:14px}
+.aging-comparison .aging-chart {max-width:850px; margin:0 auto}
+.aging-comparison-table thead th {padding:10px; white-space:nowrap}
+.aging-comparison-table tbody th {text-align:left}
+.aging-comparison .aging-comparison-note {margin:10px 0 0}
 .aging-chart {display:block; width:100%; height:auto; overflow:visible}
 .aging-chart text {font-size:13px; fill:#51645a}
 .aging-gridline {stroke:#e1e9e0; stroke-dasharray:3 4}
