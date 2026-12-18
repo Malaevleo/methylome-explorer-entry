@@ -431,6 +431,6 @@
 .sb-scroll g:focus-visible{outline:1px solid #385953}
 @media(max-width:600px){
  #bc .sb-options label{margin:0 6px}
- .sb-fields{display:grid;grid-template-columns:1.3fr 1fr;width:100%}
+ .sb-fields,.sb-fields label,.sb-fields select{width:100%}
  .sb-options button{padding:6px 8px}
 }
