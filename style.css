@@ -434,3 +434,17 @@
  .sb-fields,.sb-fields label,.sb-fields select{width:100%}
  .sb-options button{padding:6px 8px}
 }
+
+/* Clock errors against recorded age */
+#clock-literature{margin:0 0 32px;color:#203749}
+#clock-literature .cs-legend{margin:16px 0}
+#clock-literature .bc-plots{margin-bottom:16px}
+#clock-literature section{border:1px solid var(--line);border-radius:9px;padding:14px;font-size:13px}
+#clock-literature h4{font-size:17px;margin:0 0 3px}
+#clock-literature svg{margin:5px auto}
+#clock-literature rect[role]{cursor:help}
+.lit-key{display:flex;flex-wrap:wrap;gap:5px 14px;font-size:12px;font-variant-numeric:tabular-nums}
+.lit-key span,.lit-source{display:inline-flex;gap:6px;align-items:center}
+.lit-source{color:#79367e;text-decoration:underline;text-underline-offset:3px}
+.lit-source::before,.lit-key span::before{content:"";width:20px;border-top:2px dashed #884690}
+.lit-key span::before{border-top:2px dotted #405665}
